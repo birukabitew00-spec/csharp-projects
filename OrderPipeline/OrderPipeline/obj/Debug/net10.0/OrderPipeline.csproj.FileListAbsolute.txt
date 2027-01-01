@@ -1,0 +1,14 @@
+/Users/birukgeremew/Downloads/OrderPipeline/bin/Debug/net10.0/OrderPipeline
+/Users/birukgeremew/Downloads/OrderPipeline/bin/Debug/net10.0/OrderPipeline.deps.json
+/Users/birukgeremew/Downloads/OrderPipeline/bin/Debug/net10.0/OrderPipeline.runtimeconfig.json
+/Users/birukgeremew/Downloads/OrderPipeline/bin/Debug/net10.0/OrderPipeline.dll
+/Users/birukgeremew/Downloads/OrderPipeline/bin/Debug/net10.0/OrderPipeline.pdb
+/Users/birukgeremew/Downloads/OrderPipeline/obj/Debug/net10.0/OrderPipeline.GeneratedMSBuildEditorConfig.editorconfig
+/Users/birukgeremew/Downloads/OrderPipeline/obj/Debug/net10.0/OrderPipeline.AssemblyInfoInputs.cache
+/Users/birukgeremew/Downloads/OrderPipeline/obj/Debug/net10.0/OrderPipeline.AssemblyInfo.cs
+/Users/birukgeremew/Downloads/OrderPipeline/obj/Debug/net10.0/OrderPipeline.csproj.CoreCompileInputs.cache
+/Users/birukgeremew/Downloads/OrderPipeline/obj/Debug/net10.0/OrderPipeline.dll
+/Users/birukgeremew/Downloads/OrderPipeline/obj/Debug/net10.0/refint/OrderPipeline.dll
+/Users/birukgeremew/Downloads/OrderPipeline/obj/Debug/net10.0/OrderPipeline.pdb
+/Users/birukgeremew/Downloads/OrderPipeline/obj/Debug/net10.0/OrderPipeline.genruntimeconfig.cache
+/Users/birukgeremew/Downloads/OrderPipeline/obj/Debug/net10.0/ref/OrderPipeline.dll
